@@ -28,8 +28,10 @@
 | API stopped | "Can't reach the API at http://127.0.0.1:8000. Is it running?" in the sidebar and on Predict |
 | Tests | API 13 passed; UI 75 passed; contract 28 passed against the running API |
 
-Tested locally on Windows with Python 3.12. Docker Desktop failed to start on my machine during this lab, so the
-Compose setup is tested by the CI `integration` job rather than locally.
+Tested locally on Windows with Python 3.12, and with Docker Compose: `docker compose up --build --wait` starts both
+containers healthy, the dashboard container reaches the API over the Compose network, the 28 contract tests pass
+against the API container, and the dashboard at http://localhost:8501 predicts $420,817 for the API's example. CI
+repeats the Compose and contract checks on every push.
 
 ## Lesson learned
 
