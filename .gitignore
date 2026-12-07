@@ -1,0 +1,8 @@
+.venv/
+.venv-*/
+__pycache__/
+.pytest_cache/
+pytest-report.xml
+
+# The baseline's Iris model is rebuilt by baseline/FastAPI_Labs/src/train.py
+baseline/FastAPI_Labs/model/*.pkl
